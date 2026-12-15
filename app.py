@@ -17,7 +17,7 @@ import ui  # noqa: E402
 import weblab  # noqa: E402
 from rate_agent import CALLS, ask  # noqa: E402
 
-REPO = "https://github.com/Irfandroid/ai-lab-google-adk"
+REPO = "https://github.com/Irfandroid/google-adk"
 
 
 async def handler(values: dict) -> dict:

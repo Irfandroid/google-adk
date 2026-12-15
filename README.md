@@ -28,4 +28,4 @@ pytest -q
 | Tool | get_exchange_rate |
 | Session | in memory |
 
-Part of [AI Portfolio Lab](https://github.com/Irfandroid/ai-portfolio-lab). MIT licensed.
+MIT licensed.
